@@ -1,0 +1,11 @@
+{
+  "latestVersion": "1.0.0",
+  "downloadUrl": "https://github.com/itsmofahad/Studio_Pro/releases/latest",
+  "releaseNotes": "Studio Pro release with Halftone FX, Rhinestone Pro, Embroidery Studio, and Zig-Zag Path.",
+  "notification": {
+    "id": "welcome-v1",
+    "title": "Welcome to Studio Pro",
+    "message": "30-day free trial is active. Enjoy Halftone FX, Rhinestone Pro, Embroidery Studio & Zig-Zag Path.",
+    "linkUrl": ""
+  }
+}
