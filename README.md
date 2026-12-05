@@ -1,4 +1,4 @@
-# Studio Pro by ItsMoFahad (v1.0)
+# Studio Pro by ItsMoFahad (v1.1.0)
 
 **Studio Pro by ItsMoFahad** is a native Windows desktop companion suite for **CorelDRAW (X4 – 2026)** that combines four production-ready design and manufacturing engines into a single workspace with live interactive preview, one-click native CorelDRAW injection, and industry-standard exports.
 
@@ -29,13 +29,13 @@
 Download the latest build from [Releases](https://github.com/itsmofahad/Studio_Pro/releases/latest) or directly from this repository:
 
 ### Option A: Setup Wizard (Recommended)
-1. Download **`Studio_Pro_by_ItsMoFahad_Setup_v1.0.exe`**.
+1. Download **`Studio_Pro_by_ItsMoFahad_Setup_v1.1.0.exe`**.
 2. Double-click the installer *(if Windows SmartScreen shows a prompt for an unrecognized publisher, click **More info → Run anyway**)*.
 3. Follow the **Next → Choose Install Folder → Install → Finish** wizard.
 4. Launch **Studio Pro by ItsMoFahad** from the Desktop or Start Menu shortcut.
 
 ### Option B: Portable Package
-1. Download and extract **`Studio_Pro_by_ItsMoFahad_Portable_v1.0.zip`**.
+1. Download and extract **`Studio_Pro_by_ItsMoFahad_Portable_v1.1.0.zip`**.
 2. Either run **`Install.bat`** to install cleanly with shortcuts and uninstaller, or run **`App\Studio_Pro_by_ItsMoFahad.exe`** directly.
 
 ### Uninstall
@@ -107,8 +107,8 @@ Applies precision wave and decorative patterns along any open curve or closed co
 
 ## Repository Contents
 
-- `Studio_Pro_by_ItsMoFahad_Setup_v1.0.exe` — Windows step-by-step Setup Installer
-- `Studio_Pro_by_ItsMoFahad_Portable_v1.0.zip` — Portable archive with `Install.bat` and `Uninstall.bat`
+- `Studio_Pro_by_ItsMoFahad_Setup_v1.1.0.exe` — Windows step-by-step Setup Installer
+- `Studio_Pro_by_ItsMoFahad_Portable_v1.1.0.zip` — Portable archive with `Install.bat` and `Uninstall.bat`
 - `version.json` — Release manifest used by the built-in update checker
 - `README.txt` — Quick installation & system requirements summary
 
