@@ -2,8 +2,8 @@
   "latestVersion": "1.1.0",
   "minRequiredVersion": "1.1.0",
   "downloadUrl": "https://raw.githubusercontent.com/itsmofahad/Studio_Pro/main/Studio_Pro_by_ItsMoFahad_Setup_v1.1.0.exe",
-  "sha256": "e39f7246760fb5326eae3213c10cc1cb5fc69d13a7a13006b079207001986c3d",
-  "releaseNotes": "Required v1.1.0 update: Fixed expired license renewal screen (enter new key or refresh after admin renewal), synced license state on Sign In, and preserved expired key history in Dashboard.",
+  "sha256": "8ebf2b4d18107fb348915dd9f1242a7372624ad180a5ae0161d72259851ca5f7",
+  "releaseNotes": "Required v1.1.0 update: Fixed expired license renewal screen (enter new key or refresh after admin renewal), synced license state on Sign In, and preserved expired",
   "notification": {
     "id": "update-v1.1.0",
     "title": "Studio Pro v1.1.0 Update",
