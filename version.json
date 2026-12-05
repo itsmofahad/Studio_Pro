@@ -7,7 +7,7 @@
   "notification": {
     "id": "update-v1.1.0",
     "title": "Studio Pro v1.1.0 Update",
-    "message": "Required license renewal & sync patch is now live.",
-    "linkUrl": ""
+    "message": "Required license renewal & sync patch is now live. test test test ",
+    "linkUrl": "https://github.com/itsmofahad/Studio_Pro"
   }
 }
