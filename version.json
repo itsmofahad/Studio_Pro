@@ -2,7 +2,7 @@
     "latestVersion":  "1.2.0",
     "minRequiredVersion":  "1.2.0",
     "downloadUrl":  "https://raw.githubusercontent.com/itsmofahad/Studio_Pro/main/Studio_Pro_by_ItsMoFahad_Setup_v1.2.0.exe",
-    "sha256":  "eb792be1bb966ee68d09dd1808c3151d8efc87668d663a6e7689dfd7735ef08b",
+    "sha256":  "34557f2181a6dd15e760389056382aa2fce39499c8c42c6fbdbb90d1ecb39581",
     "releaseNotes":  "Required v1.2.0 update: Production Vercel API endpoint, RS256 signed trial/license verification, single-PC trial binding, Typography \u0026 ZigZag enhancements, and security hardening.",
     "notification":  {
                          "id":  "update-v1.2.0",
