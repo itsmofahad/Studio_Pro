@@ -1,13 +1,13 @@
-{
-  "latestVersion": "1.2.0",
-  "minRequiredVersion": "1.2.0",
-  "downloadUrl": "https://raw.githubusercontent.com/itsmofahad/Studio_Pro/main/Studio_Pro_by_ItsMoFahad_Setup_v1.2.0.exe",
-  "sha256": "0680a87310998a9b5232c801e3d37252ecca4126e45bf88e950757100c28a532",
-  "releaseNotes": "Required v1.2.0 update: Production Vercel API endpoint, RS256 signed trial/license verification, single-PC trial binding, Typography & ZigZag enhancements, and security hardening.",
-  "notification": {
-    "id": "update-v1.2.0",
-    "title": "Studio Pro v1.2.0 Update",
-    "message": "Required v1.2.0 update is now live with production sync, security hardening, and new design engines.",
-    "linkUrl": "https://github.com/itsmofahad/Studio_Pro"
-  }
+﻿{
+    "latestVersion":  "1.2.0",
+    "minRequiredVersion":  "1.2.0",
+    "downloadUrl":  "https://raw.githubusercontent.com/itsmofahad/Studio_Pro/main/Studio_Pro_by_ItsMoFahad_Setup_v1.2.0.exe",
+    "sha256":  "eb792be1bb966ee68d09dd1808c3151d8efc87668d663a6e7689dfd7735ef08b",
+    "releaseNotes":  "Required v1.2.0 update: Production Vercel API endpoint, RS256 signed trial/license verification, single-PC trial binding, Typography \u0026 ZigZag enhancements, and security hardening.",
+    "notification":  {
+                         "id":  "update-v1.2.0",
+                         "title":  "Studio Pro v1.2.0 Update",
+                         "message":  "Required v1.2.0 update is now live with production sync, security hardening, and new design engines.",
+                         "linkUrl":  "https://github.com/itsmofahad/Studio_Pro"
+                     }
 }
