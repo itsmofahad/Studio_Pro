@@ -1,13 +1,13 @@
 {
-  "latestVersion": "1.1.0",
-  "minRequiredVersion": "1.1.0",
-  "downloadUrl": "https://raw.githubusercontent.com/itsmofahad/Studio_Pro/main/Studio_Pro_by_ItsMoFahad_Setup_v1.1.0.exe",
-  "sha256": "8ebf2b4d18107fb348915dd9f1242a7372624ad180a5ae0161d72259851ca5f7",
-  "releaseNotes": "Required v1.1.0 update: Fixed expired license renewal screen (enter new key or refresh after admin renewal), synced license state on Sign In, and preserved expired",
+  "latestVersion": "1.2.0",
+  "minRequiredVersion": "1.2.0",
+  "downloadUrl": "https://raw.githubusercontent.com/itsmofahad/Studio_Pro/main/Studio_Pro_by_ItsMoFahad_Setup_v1.2.0.exe",
+  "sha256": "0680a87310998a9b5232c801e3d37252ecca4126e45bf88e950757100c28a532",
+  "releaseNotes": "Required v1.2.0 update: Production Vercel API endpoint, RS256 signed trial/license verification, single-PC trial binding, Typography & ZigZag enhancements, and security hardening.",
   "notification": {
-    "id": "test-update-v1.1.0",
-    "title": "Studio Pro v1.1.0 Update",
-    "message": "Required license renewal & sync patch is now live. test test test ",
+    "id": "update-v1.2.0",
+    "title": "Studio Pro v1.2.0 Update",
+    "message": "Required v1.2.0 update is now live with production sync, security hardening, and new design engines.",
     "linkUrl": "https://github.com/itsmofahad/Studio_Pro"
   }
 }

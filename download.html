@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Download Studio Pro for Windows — ItsMoFahad</title>
+  <meta name="description" content="Download Studio Pro by ItsMoFahad for Windows. Native CorelDRAW &amp; Adobe Illustrator plugin suite for Halftone, Rhinestone, Embroidery, Zig-Zag, and Typography." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'Roboto', 'sans-serif'],
+            mono: ['Consolas', '"Courier New"', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-white text-slate-900 antialiased selection:bg-blue-100 selection:text-blue-900">
+
+  <!-- Header -->
+  <header class="border-b border-slate-200 bg-white">
+    <div class="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6">
+      <div class="flex items-center gap-2.5">
+        <div class="flex h-8 w-8 items-center justify-center rounded-lg bg-slate-900 text-white font-bold text-sm tracking-tight">
+          SP
+        </div>
+        <span class="text-base font-bold tracking-tight text-slate-900">Studio Pro</span>
+        <span class="hidden sm:inline text-xs text-slate-400 font-medium">by ItsMoFahad</span>
+      </div>
+
+      <nav class="flex items-center gap-6 text-sm font-medium text-slate-600">
+        <a href="#modules" class="hover:text-slate-900 transition-colors">Modules</a>
+        <a href="#install" class="hover:text-slate-900 transition-colors">Installation</a>
+        <a href="#notes" class="hover:text-slate-900 transition-colors">Release Notes</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Download Section -->
+  <main>
+    <section class="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
+      <div class="grid items-start gap-10 lg:grid-cols-12">
+        <!-- Left Column -->
+        <div class="lg:col-span-7">
+          <p class="text-sm font-semibold text-blue-600">Windows Desktop Suite</p>
+          <h1 class="mt-2 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+            Download Studio Pro for Windows
+          </h1>
+          <p class="mt-4 max-w-xl text-base leading-relaxed text-slate-600">
+            Production companion for CorelDRAW (X4–2026) and Adobe Illustrator. Generate screen-ready halftones, hotfix rhinestone layouts, embroidery DST stitches, zig-zag paths, and typography portraits.
+          </p>
+
+          <!-- Download Buttons -->
+          <div class="mt-8 flex flex-wrap items-center gap-3">
+            <a id="setupDownloadBtn"
+               href="./Studio_Pro_by_ItsMoFahad_Setup_v1.1.0.exe"
+               download
+               class="inline-flex items-center justify-center gap-2.5 rounded-lg bg-blue-600 px-6 py-3.5 text-sm font-semibold text-white shadow-sm hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 transition-colors">
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span id="setupBtnLabel">Download Now</span>
+            </a>
+
+            <a id="portableDownloadBtn"
+               href="./Studio_Pro_by_ItsMoFahad_Portable_v1.1.0.zip"
+               download
+               class="inline-flex items-center justify-center gap-2 rounded-lg border border-slate-300 bg-white px-5 py-3.5 text-sm font-semibold text-slate-700 hover:bg-slate-50 hover:text-slate-900 transition-colors">
+              <span id="portableBtnLabel">Portable (.zip)</span>
+            </a>
+          </div>
+
+          <p id="downloadStatus" class="mt-3 min-h-[20px] text-sm font-medium text-emerald-700" role="status" aria-live="polite"></p>
+
+          <div class="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-slate-500">
+            <span>Windows 7 SP1 / 10 / 11</span>
+            <span>&bull;</span>
+            <span>.NET Framework 4.8</span>
+            <span>&bull;</span>
+            <span>30-Day Free Trial</span>
+            <span>&bull;</span>
+            <span>Direct Download (No Sign-Up)</span>
+          </div>
+        </div>
+
+        <!-- Right Column: Clean Release Details Box -->
+        <div class="lg:col-span-5">
+          <div class="rounded-xl border border-slate-200 bg-slate-50 p-6">
+            <div class="flex items-center justify-between border-b border-slate-200 pb-4">
+              <div>
+                <div class="text-xs font-medium uppercase tracking-wider text-slate-500">Current Release</div>
+                <div id="heroVersionTag" class="mt-0.5 text-xl font-bold text-slate-900">v1.1.0</div>
+              </div>
+              <span class="inline-flex items-center rounded-md bg-emerald-50 px-2.5 py-1 text-xs font-semibold text-emerald-700 ring-1 ring-inset ring-emerald-600/20">
+                Stable
+              </span>
+            </div>
+
+            <dl class="mt-4 divide-y divide-slate-200 text-sm">
+              <div class="flex justify-between py-2.5">
+                <dt class="text-slate-500">Installer File</dt>
+                <dd id="metaFileName" class="font-medium text-slate-900 text-right break-all pl-4">Studio_Pro_by_ItsMoFahad_Setup_v1.1.0.exe</dd>
+              </div>
+              <div class="flex justify-between py-2.5">
+                <dt class="text-slate-500">Operating System</dt>
+                <dd class="font-medium text-slate-900">Windows (64-bit / 32-bit)</dd>
+              </div>
+              <div class="flex justify-between py-2.5">
+                <dt class="text-slate-500">Host Applications</dt>
+                <dd class="font-medium text-slate-900 text-right">CorelDRAW X4–2026, Illustrator</dd>
+              </div>
+            </dl>
+
+            <div class="mt-4 pt-3 border-t border-slate-200">
+              <div class="flex items-center justify-between mb-1.5">
+                <span class="text-xs font-medium text-slate-500">SHA-256 Checksum</span>
+                <button id="copyShaBtn" type="button" class="text-xs font-semibold text-blue-600 hover:text-blue-700">
+                  Copy
+                </button>
+              </div>
+              <div id="shaValue" class="rounded-md border border-slate-200 bg-white px-3 py-2 font-mono text-[11px] text-slate-600 break-all">
+                Loading...
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modules Section -->
+    <section id="modules" class="border-t border-slate-200 bg-slate-50/70 py-12">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <h2 class="text-xl font-bold tracking-tight text-slate-900">Included Tools</h2>
+        <p class="mt-1 text-sm text-slate-600">All five modules run inside one lightweight workspace with direct CorelDRAW &amp; Illustrator injection.</p>
+
+        <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <div class="rounded-lg border border-slate-200 bg-white p-5">
+            <h3 class="text-sm font-bold text-slate-900">Halftone FX</h3>
+            <p class="mt-1.5 text-sm text-slate-600">Vector &amp; monochrome halftone dots, CMYK screens, FM dither, and continuous variable-width line ribbons.</p>
+          </div>
+          <div class="rounded-lg border border-slate-200 bg-white p-5">
+            <h3 class="text-sm font-bold text-slate-900">Rhinestone Pro</h3>
+            <p class="mt-1.5 text-sm text-slate-600">Hotfix stone &amp; stud layouts with Drop/Erase editing, clash cleanup, cost estimation, and cutter SVG export.</p>
+          </div>
+          <div class="rounded-lg border border-slate-200 bg-white p-5">
+            <h3 class="text-sm font-bold text-slate-900">Embroidery Studio</h3>
+            <p class="mt-1.5 text-sm text-slate-600">Tatami fill and satin border stitch engine with underlay, 3D thread preview, and Tajima .DST export.</p>
+          </div>
+          <div class="rounded-lg border border-slate-200 bg-white p-5">
+            <h3 class="text-sm font-bold text-slate-900">Zig-Zag Path</h3>
+            <p class="mt-1.5 text-sm text-slate-600">Zig-zag, smooth wave, sawtooth, scallop, and EKG vector path deformations injected as native curves.</p>
+          </div>
+          <div class="rounded-lg border border-slate-200 bg-white p-5">
+            <h3 class="text-sm font-bold text-slate-900">Typography &amp; ASCII</h3>
+            <p class="mt-1.5 text-sm text-slate-600">ASCII art portraits, rotated word-clouds, tonal wavy text rows, and envelope-warped vector fills.</p>
+          </div>
+          <div class="rounded-lg border border-slate-200 bg-white p-5">
+            <h3 class="text-sm font-bold text-slate-900">Direct Host Bridge</h3>
+            <p class="mt-1.5 text-sm text-slate-600">Auto-detects installed CorelDRAW and Adobe Illustrator versions with single-step Ctrl+Z undo support.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Installation & Release Notes -->
+    <section id="install" class="border-t border-slate-200 bg-white py-12">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="grid gap-10 lg:grid-cols-12">
+          <div class="lg:col-span-7">
+            <h2 class="text-xl font-bold tracking-tight text-slate-900">How to Install</h2>
+            <ol class="mt-5 space-y-4">
+              <li class="flex gap-3.5">
+                <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-slate-900 text-xs font-bold text-white">1</span>
+                <div class="text-sm text-slate-600">
+                  <strong class="text-slate-900">Download the Setup (.exe)</strong> using the blue button above. Your browser downloads it directly from this page.
+                </div>
+              </li>
+              <li class="flex gap-3.5">
+                <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-slate-900 text-xs font-bold text-white">2</span>
+                <div class="text-sm text-slate-600">
+                  <strong class="text-slate-900">Run the installer.</strong> If Windows SmartScreen prompts for an unknown publisher, click <em>More info &rarr; Run anyway</em>.
+                </div>
+              </li>
+              <li class="flex gap-3.5">
+                <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-slate-900 text-xs font-bold text-white">3</span>
+                <div class="text-sm text-slate-600">
+                  <strong class="text-slate-900">Open Studio Pro</strong> from your Desktop shortcut, sign in for a 30-day Free Trial, and click <em>Connect</em> with CorelDRAW or Illustrator open.
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <div id="notes" class="lg:col-span-5">
+            <h2 class="text-xl font-bold tracking-tight text-slate-900">Release Notes</h2>
+            <div class="mt-4 rounded-lg border border-slate-200 bg-slate-50 p-5 text-sm leading-relaxed text-slate-700">
+              <p id="releaseNotesText">Loading release notes...</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 bg-slate-50 py-6">
+    <div class="mx-auto flex max-w-6xl flex-col items-start justify-between gap-2 px-4 text-xs text-slate-500 sm:flex-row sm:items-center sm:px-6">
+      <span>&copy; Studio Pro by ItsMoFahad</span>
+      <span>Support: <a href="mailto:design4youonline@gmail.com" class="text-slate-700 hover:underline">design4youonline@gmail.com</a></span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var heroVersionTag = document.getElementById("heroVersionTag");
+      var metaFileName = document.getElementById("metaFileName");
+      var shaValue = document.getElementById("shaValue");
+      var releaseNotesText = document.getElementById("releaseNotesText");
+      var setupBtn = document.getElementById("setupDownloadBtn");
+      var setupBtnLabel = document.getElementById("setupBtnLabel");
+      var portableBtn = document.getElementById("portableDownloadBtn");
+      var portableBtnLabel = document.getElementById("portableBtnLabel");
+      var downloadStatus = document.getElementById("downloadStatus");
+      var copyShaBtn = document.getElementById("copyShaBtn");
+
+      function extractFileName(url, fallback) {
+        if (!url) return fallback;
+        var clean = url.split("?")[0].split("#")[0];
+        var idx = clean.lastIndexOf("/");
+        return idx >= 0 ? clean.slice(idx + 1) : clean;
+      }
+
+      function resolveDirectSetupUrl(data, version) {
+        var fileName = "Studio_Pro_by_ItsMoFahad_Setup_v" + version + ".exe";
+        var url = data && data.downloadUrl ? String(data.downloadUrl).trim() : "";
+        if (url && /\.(exe|zip)$/i.test(url.split("?")[0])) {
+          fileName = extractFileName(url, fileName);
+          var host = (window.location.hostname || "").toLowerCase();
+          if (window.location.protocol === "file:" || host.endsWith("github.io") || host === "localhost" || host === "127.0.0.1") {
+            return "./" + fileName;
+          }
+          return url;
+        }
+        return "./" + fileName;
+      }
+
+      function resolveDirectPortableUrl(setupUrl, version) {
+        var baseName = "Studio_Pro_by_ItsMoFahad_Portable_v" + version + ".zip";
+        if (setupUrl && /Studio_Pro_by_ItsMoFahad_Setup_v[^/]+\.exe$/i.test(setupUrl)) {
+          return setupUrl.replace(/Studio_Pro_by_ItsMoFahad_Setup_v[^/]+\.exe$/i, baseName);
+        }
+        return "./" + baseName;
+      }
+
+      function startDirectDownload(url, fileName) {
+        downloadStatus.textContent = "Downloading " + fileName + "...";
+        var a = document.createElement("a");
+        a.href = url;
+        a.setAttribute("download", fileName);
+        a.style.display = "none";
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+      }
+
+      setupBtn.addEventListener("click", function (e) {
+        var url = setupBtn.getAttribute("href");
+        var fileName = setupBtn.getAttribute("download") || extractFileName(url, "Studio_Pro_Setup.exe");
+        if (url && /^https?:\/\//i.test(url)) {
+          e.preventDefault();
+          startDirectDownload(url, fileName);
+        } else {
+          downloadStatus.textContent = "Downloading " + fileName + "...";
+        }
+      });
+
+      portableBtn.addEventListener("click", function (e) {
+        var url = portableBtn.getAttribute("href");
+        var fileName = portableBtn.getAttribute("download") || extractFileName(url, "Studio_Pro_Portable.zip");
+        if (url && /^https?:\/\//i.test(url)) {
+          e.preventDefault();
+          startDirectDownload(url, fileName);
+        } else {
+          downloadStatus.textContent = "Downloading " + fileName + "...";
+        }
+      });
+
+      copyShaBtn.addEventListener("click", function () {
+        var text = shaValue.textContent || "";
+        if (!text || text === "Loading..." || text === "N/A") return;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function () {
+            copyShaBtn.textContent = "Copied";
+            setTimeout(function () { copyShaBtn.textContent = "Copy"; }, 1800);
+          });
+        }
+      });
+
+      fetch("./version.json?t=" + Date.now(), { cache: "no-store" })
+        .then(function (res) {
+          if (!res.ok) throw new Error("HTTP " + res.status);
+          return res.json();
+        })
+        .then(function (data) {
+          var version = String(data.latestVersion || "1.1.0").trim();
+          var setupUrl = resolveDirectSetupUrl(data, version);
+          var portableUrl = resolveDirectPortableUrl(setupUrl, version);
+          var setupFile = extractFileName(setupUrl, "Studio_Pro_by_ItsMoFahad_Setup_v" + version + ".exe");
+          var portableFile = extractFileName(portableUrl, "Studio_Pro_by_ItsMoFahad_Portable_v" + version + ".zip");
+
+          heroVersionTag.textContent = "v" + version;
+          metaFileName.textContent = setupFile;
+          shaValue.textContent = data.sha256 ? String(data.sha256) : "N/A";
+          releaseNotesText.textContent = data.releaseNotes ? String(data.releaseNotes) : "Latest stable release.";
+
+          setupBtn.setAttribute("href", setupUrl);
+          setupBtn.setAttribute("download", setupFile);
+          setupBtnLabel.textContent = "Download Now (v" + version + ")";
+
+          portableBtn.setAttribute("href", portableUrl);
+          portableBtn.setAttribute("download", portableFile);
+          portableBtnLabel.textContent = "Portable v" + version + " (.zip)";
+        })
+        .catch(function () {
+          releaseNotesText.textContent = "Latest installer and portable build are ready to download above.";
+        });
+    })();
+  </script>
+</body>
+</html>
