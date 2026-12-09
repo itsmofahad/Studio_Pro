@@ -111,7 +111,7 @@ Applies precision wave and decorative patterns along any open curve or closed co
 - `Studio_Pro_by_ItsMoFahad_Setup_v1.2.0.exe` — Windows step-by-step Setup Installer
 - `Studio_Pro_by_ItsMoFahad_Portable_v1.2.0.zip` — Portable archive with `Install.bat` and `Uninstall.bat`
 - `version.json` — Release manifest used by the built-in update checker
-- `Web page/` — Next.js + Tailwind CSS product & direct download website
+- `website/` — Next.js + Tailwind CSS product & direct download website
 
 ---
 

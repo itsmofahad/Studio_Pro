@@ -3,7 +3,7 @@ export const VERSION_MANIFEST_URL =
 
 export const GITHUB_ASSET_BASE =
   (process.env.NEXT_PUBLIC_ASSET_BASE_URL ||
-    "https://raw.githubusercontent.com/itsmofahad/Studio_Pro/main/Web%20page/public").replace(/\/+$/, "");
+    "https://raw.githubusercontent.com/itsmofahad/Studio_Pro/main/website/public").replace(/\/+$/, "");
 
 export function githubAsset(relativePath) {
   const clean = String(relativePath || "").replace(/^\/+/, "");
