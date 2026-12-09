@@ -1,6 +1,6 @@
-# Studio Pro by ItsMoFahad (v1.1.0)
+# Studio Pro by ItsMoFahad (v1.2.0)
 
-**Studio Pro by ItsMoFahad** is a native Windows desktop companion suite for **CorelDRAW (X4 – 2026)** that combines four production-ready design and manufacturing engines into a single workspace with live interactive preview, one-click native CorelDRAW injection, and industry-standard exports.
+**Studio Pro by ItsMoFahad** is a native Windows desktop companion suite for **CorelDRAW (X4 – 2026)** and **Adobe Illustrator (CS6 – CC 2026+)** that combines five production-ready design and manufacturing engines into a single workspace with live interactive preview, one-click host injection, and industry-standard exports.
 
 ---
 
@@ -8,10 +8,11 @@
 
 | Module | Purpose | Key Outputs |
 | :--- | :--- | :--- |
-| **Halftone FX** | Vector & monochrome halftone screening from bitmaps, PowerClips, gradients, and vectors | Native CorelDRAW vector curves, SVG, PNG, 600 DPI 1-bpp Mono TIFF |
-| **Rhinestone Pro** | Hotfix rhinestone & stud layout generator with interactive Drop/Erase editing & costing | Native CorelDRAW shapes, Plotter Cut Hairline, SVG |
-| **Embroidery Studio** | Stitch planning with Tatami Fill, Satin Border, underlay, and 3D thread mockup | Machine `.DST`, Vector SVG, 3D Mockup PNG, CorelDRAW Inject |
-| **Zig-Zag Path** | Parametric wave, zig-zag, castellated, EKG, and decorative outline generator | Native CorelDRAW curves, 600 DPI Mono TIFF, SVG, DXF |
+| **Halftone FX** | Vector & monochrome halftone screening, FM dithering, and continuous variable-width line ribbons | Native CorelDRAW / Illustrator vector curves, SVG, PNG, 600 DPI 1-bpp Mono TIFF |
+| **Rhinestone Pro** | Hotfix rhinestone & stud layout generator with interactive Drop/Erase editing & costing | Native CorelDRAW / Illustrator shapes, Plotter Cut Hairline, SVG |
+| **Embroidery Studio** | Stitch planning with Tatami Fill, Satin Border, underlay, and 3D thread mockup | Machine `.DST`, Vector SVG, 3D Mockup PNG, Host Inject |
+| **Zig-Zag Path** | Parametric wave, zig-zag, castellated, EKG, and decorative outline generator | Native CorelDRAW / Illustrator curves, 600 DPI Mono TIFF, SVG, DXF |
+| **Typography & ASCII Studio** | Monospace ASCII portraits, rotated Word-Cloud art, tonal wavy text rows, and envelope-warped vector fills | Converted curve SVG, Editable Text SVG, `.TXT`, PNG, 1-bpp Mono TIFF, Host Inject |
 
 ---
 
@@ -29,13 +30,13 @@
 Download the latest build from [Releases](https://github.com/itsmofahad/Studio_Pro/releases/latest) or directly from this repository:
 
 ### Option A: Setup Wizard (Recommended)
-1. Download **`Studio_Pro_by_ItsMoFahad_Setup_v1.1.0.exe`**.
+1. Download **`Studio_Pro_by_ItsMoFahad_Setup_v1.2.0.exe`**.
 2. Double-click the installer *(if Windows SmartScreen shows a prompt for an unrecognized publisher, click **More info → Run anyway**)*.
 3. Follow the **Next → Choose Install Folder → Install → Finish** wizard.
 4. Launch **Studio Pro by ItsMoFahad** from the Desktop or Start Menu shortcut.
 
 ### Option B: Portable Package
-1. Download and extract **`Studio_Pro_by_ItsMoFahad_Portable_v1.1.0.zip`**.
+1. Download and extract **`Studio_Pro_by_ItsMoFahad_Portable_v1.2.0.zip`**.
 2. Either run **`Install.bat`** to install cleanly with shortcuts and uninstaller, or run **`App\Studio_Pro_by_ItsMoFahad.exe`** directly.
 
 ### Uninstall
@@ -107,10 +108,10 @@ Applies precision wave and decorative patterns along any open curve or closed co
 
 ## Repository Contents
 
-- `Studio_Pro_by_ItsMoFahad_Setup_v1.1.0.exe` — Windows step-by-step Setup Installer
-- `Studio_Pro_by_ItsMoFahad_Portable_v1.1.0.zip` — Portable archive with `Install.bat` and `Uninstall.bat`
+- `Studio_Pro_by_ItsMoFahad_Setup_v1.2.0.exe` — Windows step-by-step Setup Installer
+- `Studio_Pro_by_ItsMoFahad_Portable_v1.2.0.zip` — Portable archive with `Install.bat` and `Uninstall.bat`
 - `version.json` — Release manifest used by the built-in update checker
-- `README.txt` — Quick installation & system requirements summary
+- `Web page/` — Next.js + Tailwind CSS product & direct download website
 
 ---
 
