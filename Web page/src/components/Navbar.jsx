@@ -1,3 +1,5 @@
+"use client";
+
 import React from "react";
 import { Download } from "lucide-react";
 import { githubAsset } from "../lib/release";
@@ -9,6 +11,10 @@ export default function Navbar({ version, downloadUrl }) {
         <a href="#" className="flex items-center gap-3">
           <img
             src={githubAsset("logo/logo.svg")}
+            onError={(e) => {
+              e.currentTarget.onerror = null;
+              e.currentTarget.src = "/logo/logo.svg";
+            }}
             alt="Studio Pro Logo"
             width={36}
             height={36}

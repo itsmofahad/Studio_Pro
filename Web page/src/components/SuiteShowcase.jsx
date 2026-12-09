@@ -1,3 +1,5 @@
+"use client";
+
 import React from "react";
 import { Layers, Cpu, Zap, CheckCircle2 } from "lucide-react";
 import { githubAsset } from "../lib/release";
@@ -176,6 +178,10 @@ export default function SuiteShowcase() {
             <div className="flex h-12 w-12 items-center justify-center rounded-xl border border-cyan-400/40 bg-cyan-500/15 shadow-lg shadow-cyan-500/15">
               <img
                 src={githubAsset("logo/logo.svg")}
+                onError={(e) => {
+                  e.currentTarget.onerror = null;
+                  e.currentTarget.src = "/logo/logo.svg";
+                }}
                 alt="Studio Pro"
                 width={28}
                 height={28}
